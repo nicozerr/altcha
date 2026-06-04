@@ -6,7 +6,7 @@ const i18n = {
 	error: 'Проверката не успеа. Обидете се подоцна.',
 	expired: 'Проверката истече. Обидете се повторно.',
 	footer:
-		'Заштитено со <a href="https://altcha.org/" tabindex="-1" target="_blank" aria-label="Altcha (официјален веб-сајт)">ALTCHA</a>',
+		'Заштитено со <a href="https://altcha.org/" target="_blank" aria-label="Altcha (официјален веб-сајт)">ALTCHA</a>',
 	getAudioChallenge: 'Земете аудио предизвик',
 	label: 'Јас не сум робот',
 	loading: 'Се вчитува...',

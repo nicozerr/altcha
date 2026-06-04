@@ -4,7 +4,7 @@ const i18n = {
   enterCodeAria: "Introduceți codul pe care îl auziți. Apăsați Spațiu pentru a reda audio.",
   error: "Verificarea a eșuat. Încearcă din nou mai târziu.",
   expired: "Verificarea a expirat. Încearcă din nou.",
-  footer: 'Protejat de <a href="https://altcha.org/" tabindex="-1" target="_blank" aria-label="Altcha (site oficial)">ALTCHA</a>',
+  footer: 'Protejat de <a href="https://altcha.org/" target="_blank" aria-label="Altcha (site oficial)">ALTCHA</a>',
   getAudioChallenge: "Obține o provocare audio",
   label: "Nu sunt un robot",
   loading: "Se încarcă...",

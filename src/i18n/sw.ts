@@ -5,7 +5,7 @@ const i18n = {
 	error: 'Uthibitishaji umeshindwa. Jaribu tena baadaye.',
 	expired: 'Uthibitishaji umeisha. Jaribu tena.',
 	footer:
-		'Imealindwa na <a href="https://altcha.org/" tabindex="-1" target="_blank" aria-label="Altcha (tovuti rasmi)">ALTCHA</a>',
+		'Imealindwa na <a href="https://altcha.org/" target="_blank" aria-label="Altcha (tovuti rasmi)">ALTCHA</a>',
 	getAudioChallenge: 'Pata changamoto ya sauti',
 	label: 'Mimi sio roboti',
 	loading: 'Inapakia...',

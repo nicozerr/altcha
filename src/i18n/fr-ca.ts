@@ -6,7 +6,7 @@ const i18n = {
 	error: 'Échec de la vérification. Réessayez plus tard.',
 	expired: 'La vérification a expiré. Réessayez.',
 	footer:
-		'Protégé par <a href="https://altcha.org/" tabindex="-1" target="_blank" aria-label="Altcha (site officiel)">ALTCHA</a>',
+		'Protégé par <a href="https://altcha.org/" target="_blank" aria-label="Altcha (site officiel)">ALTCHA</a>',
 	getAudioChallenge: 'Obtenir un défi audio',
 	label: 'Je ne suis pas un robot',
 	loading: 'Chargement...',
